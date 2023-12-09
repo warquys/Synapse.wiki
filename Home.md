@@ -1,1 +1,1 @@
-The entire Documentation can be found [here](https://docs.synapsesl.xyz/)
+The entire Documentation can be found [here](https://docs3.synapsesl.xyz/)
